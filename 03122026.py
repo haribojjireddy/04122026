@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 from sklearn.tree import DecisionTreeClassifier
-streamlit run app.py
+
 
 # 1. Create dataset
 data = {
