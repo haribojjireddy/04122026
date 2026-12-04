@@ -44,4 +44,4 @@ if st.button("Submit"):
     prediction = model.predict(new_data)
 
     st.success(f"Hello {name}!")
-    st.write("Loan Approval Status:", prediction[0])streamlit run app.py
+    st.write("Loan Approval Status:", prediction[0])
